@@ -420,8 +420,46 @@ button .ui-icon,a .ui-icon { width:18px; height:18px; }
 @media(max-width:960px){.site-header{height:auto}.header-inner{flex-wrap:wrap;gap:4px;padding:16px 24px 0}.site-nav{width:100%;justify-content:space-between;gap:12px}.site-nav .gn{padding:14px 0}.site-nav .gn.on:after{bottom:0}}
 @media(max-width:620px){.header-inner{padding:14px 16px 0}.site-nav{gap:7px}.site-nav .gn{font-size:12px;letter-spacing:-.4px}}
 
+</style><style>
+/* A shared nutrition menu; native details also works without JavaScript. */
+.site-nav--nutrition .nav-nutrition { position:relative; flex:0 0 auto; }
+.site-nav--nutrition .nutrition-toggle { list-style:none; display:flex; align-items:center; gap:5px; cursor:pointer; }
+.site-nav--nutrition .nutrition-toggle::-webkit-details-marker { display:none; }
+.site-nav--nutrition .nutrition-toggle::marker { content:""; }
+.site-nav--nutrition .nutrition-toggle svg { flex:none; transition:transform .18s ease; }
+.site-nav--nutrition .nav-nutrition[open] .nutrition-toggle { color:var(--forest); }
+.site-nav--nutrition .nav-nutrition[open] .nutrition-toggle svg { transform:rotate(180deg); }
+.site-nav--nutrition .nutrition-menu { position:absolute; right:0; top:calc(100% - 14px); z-index:20; width:252px; padding:8px; border:1px solid var(--border); border-radius:14px; background:#fff; box-shadow:0 12px 32px rgba(8,62,50,.12); }
+.site-nav--nutrition .nutrition-menu a { display:flex; align-items:center; min-height:48px; padding:11px 14px; border-radius:8px; color:var(--text2); font-size:14px; line-height:1.6; font-weight:600; }
+.site-nav--nutrition .nutrition-menu a:hover,.site-nav--nutrition .nutrition-menu a[aria-current="page"] { background:#edf3ef; color:var(--forest); }
+.nutrition-subnav { display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; margin:24px 0 0; padding-bottom:18px; border-bottom:1px solid var(--border2); }
+.nutrition-subnav-label { color:var(--text2); font-size:13px; font-weight:600; }
+.nutrition-subnav-links { display:flex; flex-wrap:wrap; gap:8px; }
+.nutrition-subnav-links a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:9px 15px; border:1px solid var(--border); border-radius:9px; font-size:14px; font-weight:600; line-height:1.5; background:#fff; color:var(--text2); }
+.nutrition-subnav-links a:hover { border-color:#8bab99; color:var(--forest); }
+.nutrition-subnav-links a[aria-current="page"] { background:var(--forest); border-color:var(--forest); color:#fff; }
+.pillar-tool-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.pillar-tool-links a { display:inline-flex; align-items:center; gap:10px; min-height:42px; padding:8px 12px; border:1px solid #b4c9bd; border-radius:9px; background:#edf3ef; color:var(--forest); font-size:13px; font-weight:700; line-height:1.6; }
+.pillar-tool-links a:hover { background:#e2eddf; border-color:var(--forest); }
+@media(max-width:960px) {
+ .site-nav--nutrition .nutrition-menu { top:100%; }
+}
+@media(max-width:620px) {
+ .site-nav--nutrition { position:relative; gap:7px; }
+ .site-nav--nutrition .nav-nutrition { position:static; }
+ .site-nav--nutrition .nutrition-toggle { gap:3px; }
+ .site-nav--nutrition .nutrition-toggle svg { width:12px; height:12px; }
+ .site-nav--nutrition .nutrition-menu { left:0; right:0; width:auto; }
+ .nutrition-subnav { display:block; margin-top:19px; padding-bottom:16px; }
+ .nutrition-subnav-label { display:block; margin-bottom:10px; font-size:12px; }
+ .nutrition-subnav-links { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+ .nutrition-subnav-links a { padding:10px 7px; font-size:12px; }
+ .pillar-tool-links { flex-direction:column; align-items:flex-start; }
+}
+@media(prefers-reduced-motion:reduce) { .site-nav--nutrition .nutrition-toggle svg { transition:none; } }
+
 </style></head>
-<body class="page-lifespan tool-page"><a class="skip-link" href="#main">본문으로 바로가기</a><header class="site-header"><div class="header-inner"><a class="brand" href="../index.html" aria-label="개 알려주는 남자 홈"><span class="brand-mark"><span class="brand-digits">20</span></span><span class="brand-type">개 알려주는 남자<small>수의사 이세원</small></span></a><nav class="site-nav" aria-label="주 메뉴"><a href="../index.html" class="gn ">홈</a><a href="../calorie/index.html" class="gn ">칼로리 계산기</a><a href="index.html" class="gn on" aria-current="page">견종별 수명</a><a href="../certified/index.html" class="gn ">인증 병원</a></nav></div></header>
+<body class="page-lifespan tool-page"><a class="skip-link" href="#main">본문으로 바로가기</a><header class="site-header"><div class="header-inner"><a class="brand" href="../index.html" aria-label="개 알려주는 남자 홈"><span class="brand-mark"><span class="brand-digits">20</span></span><span class="brand-type">개 알려주는 남자<small>수의사 이세원</small></span></a><nav class="site-nav site-nav--nutrition" aria-label="주 메뉴"><a href="../index.html" class="gn ">홈</a><details class="nav-nutrition"><summary class="gn nutrition-toggle"><span>건강한 체중과 영양</span><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg></summary><div class="nutrition-menu"><a href="../body-condition/index.html">건강한 체중 평가</a><a href="../calorie/index.html">개알남 칼로리 계산기</a></div></details><a href="index.html" class="gn on" aria-current="page">견종별 수명</a><a href="../certified/index.html" class="gn ">인증 병원</a></nav></div></header>
 
 
 
@@ -787,6 +825,28 @@ render();
       return {energy:document.getElementById('r-der').textContent,foodGrams:document.getElementById('r-total').textContent,stage:document.getElementById('r-stage').textContent};
     }});
   }
+})();
+
+</script><script>
+/* Native disclosure, with predictable dismissal for touch and keyboard users. */
+(() => {
+  const menus = [...document.querySelectorAll('.nav-nutrition')];
+  if (!menus.length) return;
+  document.addEventListener('pointerdown', event => {
+    menus.forEach(menu => { if (!menu.contains(event.target)) menu.open = false; });
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    menus.forEach(menu => {
+      if (!menu.open) return;
+      const focusWasInside = menu.contains(document.activeElement);
+      menu.open = false;
+      if (focusWasInside) menu.querySelector('summary').focus();
+    });
+  });
+  menus.forEach(menu => menu.addEventListener('focusout', event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+  }));
 })();
 
 </script></body>
