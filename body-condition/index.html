@@ -275,7 +275,7 @@ button .ui-icon,a .ui-icon { width:18px; height:18px; }
 .page-calorie .water-block .ws { margin-top:4px; color:#426574; font-family:var(--sans); font-size:13px; font-weight:500; line-height:1.6; }
 @media(max-width:620px) { .page-calorie .water-block { padding:18px; } .page-calorie .water-block .wv { font-size:30px; } }
 
-/* Five navigation links, including the poison encyclopedia. */
+/* Main navigation */
 .site-nav{gap:22px}
 @media(max-width:960px){.site-header{height:auto}.header-inner{flex-wrap:wrap;gap:4px;padding:16px 24px 0}.site-nav{width:100%;justify-content:space-between;gap:12px}.site-nav .gn{padding:14px 0}.site-nav .gn.on:after{bottom:0}}
 @media(max-width:620px){.header-inner{padding:14px 16px 0}.site-nav{gap:7px}.site-nav .gn{font-size:12px;letter-spacing:-.4px}}
@@ -302,7 +302,7 @@ button .ui-icon,a .ui-icon { width:18px; height:18px; }
 .pillar-tool-links a { display:inline-flex; align-items:center; gap:10px; min-height:42px; padding:8px 12px; border:1px solid #b4c9bd; border-radius:9px; background:#edf3ef; color:var(--forest); font-size:13px; font-weight:700; line-height:1.6; }
 .pillar-tool-links a:hover { background:#e2eddf; border-color:var(--forest); }
 @media(max-width:960px) {
- .site-nav--nutrition .nutrition-menu { top:100%; }
+ .site-nav--nutrition .nutrition-menu { left:0; right:auto; top:100%; }
 }
 @media(max-width:620px) {
  .site-nav--nutrition { position:relative; gap:7px; }
@@ -315,6 +315,13 @@ button .ui-icon,a .ui-icon { width:18px; height:18px; }
  .nutrition-subnav-links { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
  .nutrition-subnav-links a { padding:10px 7px; font-size:12px; }
  .pillar-tool-links { flex-direction:column; align-items:flex-start; }
+}
+@media(max-width:379px) {
+ .site-nav--nutrition .nav-long { display:none; }
+}
+@media(max-width:349px) {
+ .header-inner { padding-inline:10px; }
+ .site-nav--nutrition { gap:4px; }
 }
 @media(prefers-reduced-motion:reduce) { .site-nav--nutrition .nutrition-toggle svg { transition:none; } }
 
@@ -496,7 +503,7 @@ button .ui-icon,a .ui-icon { width:18px; height:18px; }
 @media(max-width:480px){.bc-section{padding:36px 0}.bc-section-heading h2{font-size:23px;letter-spacing:-.6px}.bc-kicker{font-size:12px}.bc-explorer{padding:19px 15px;border-radius:17px}.bc-score-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:20px}.bc-score{min-height:59px;flex-direction:row;gap:7px}.bc-score span{font-size:23px}.bc-score small{margin:0;font-size:10px}.bc-explorer-top h3{font-size:14px}.bc-explorer-top>span{font-size:11px}.bc-view-labels{font-size:11px}.bc-dog-figure{padding:16px 6px;min-height:210px}.bc-dog-figure figcaption{font-size:10px}.bc-score-number{font-size:37px}.bc-checks dd{font-size:13px}.bc-score-info h3{font-size:19px;gap:12px}.bc-overview-grid{grid-template-columns:1fr}.bc-mini{padding:22px}.bc-mini img{max-height:220px}.bc-overview>summary{padding:16px;font-size:13px}.bc-mcs-note{padding:19px 16px;gap:12px}.bc-note-mark{width:27px;height:27px;font-size:20px}.bc-mcs-note strong{font-size:16px}.bc-mcs-note p{font-size:13px}.bc-mcs-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:20px}.bc-mcs-tab{font-size:13px;min-height:48px;padding:11px 6px}.bc-mcs-panel figure{padding:12px 8px}.bc-mcs-panel h3{font-size:21px}.bc-mcs-panel p{font-size:14px}.bc-sites{margin-top:26px}.bc-sites-visual{padding:23px 18px}.bc-sites h3{font-size:22px}.bc-sites-list p{font-size:13px}.bc-care-grid h3{font-size:17px}.bc-care-grid p{font-size:13px}.bc-faq summary{font-size:14px;padding:18px 0}.bc-faq details p{font-size:13px}.bc-next{padding:27px 23px;border-radius:18px}.bc-next h2{font-size:23px}.bc-next .button{width:100%;justify-content:space-between;font-size:13px;padding:14px}.bc-desktop-break{display:none}.bc-jump-links .button{gap:20px}.bc-three{padding:5px 18px}}
 
 </style></head>
-<body class="page-body-condition tool-page"><a class="skip-link" href="#main">본문으로 바로가기</a><header class="site-header"><div class="header-inner"><a class="brand" href="../index.html" aria-label="개 알려주는 남자 홈"><span class="brand-mark"><span class="brand-digits">20</span></span><span class="brand-type">개 알려주는 남자<small>수의사 이세원</small></span></a><nav class="site-nav site-nav--nutrition" aria-label="주 메뉴"><a href="../index.html" class="gn ">홈</a><details class="nav-nutrition"><summary class="gn nutrition-toggle on"><span>건강한 체중과 영양</span><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg></summary><div class="nutrition-menu"><a href="index.html" aria-current="page">건강한 체중 평가</a><a href="../calorie/index.html">개알남 칼로리 계산기</a></div></details><a href="../lifespan/index.html" class="gn ">견종별 수명</a><a href="../certified/index.html" class="gn ">인증 병원</a></nav></div></header>
+<body class="page-body-condition tool-page"><a class="skip-link" href="#main">본문으로 바로가기</a><header class="site-header"><div class="header-inner"><a class="brand" href="../index.html" aria-label="개 알려주는 남자 홈"><span class="brand-mark"><span class="brand-digits">20</span></span><span class="brand-type">개 알려주는 남자<small>수의사 이세원</small></span></a><nav class="site-nav site-nav--nutrition" aria-label="주 메뉴"><a href="../index.html" class="gn ">홈</a><details class="nav-nutrition"><summary class="gn nutrition-toggle on"><span><span class="nav-long">건강한 </span>체중과 영양</span><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg></summary><div class="nutrition-menu"><a href="index.html" aria-current="page">건강한 체중 평가</a><a href="../calorie/index.html">개알남 칼로리 계산기</a></div></details><a href="../vitals/index.html" class="gn" aria-label="심박수·수면 중 호흡수 측정기">심박수·호흡수</a><a href="../lifespan/index.html" class="gn ">견종별 수명</a><a href="../certified/index.html" class="gn ">인증 병원</a></nav></div></header>
 <main class="wrap bc-main" id="main">
 <div class="nutrition-subnav" role="navigation" aria-label="건강한 체중과 영양 하위 메뉴"><span class="nutrition-subnav-label">건강한 체중과 영양</span><div class="nutrition-subnav-links"><a href="index.html" aria-current="page">건강한 체중 평가</a><a href="../calorie/index.html">개알남 칼로리 계산기</a></div></div>
 <section class="page-heading"><div><h1>건강한 체중 평가</h1><p class="page-description">몸무게, 지방, 근육. 세 가지를 함께 살펴보세요.</p></div></section>
